@@ -5,7 +5,7 @@ Generated pre-dawn by the `briefing` workflow (Phase 6+). Until a validated cand
 exists, this stays empty by design.
 
 
-## Briefing 2026-11-28
+## Briefing 2026-12-01
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
 ### Event-risk calendar (next 14 days — 13 official FXMacroData times, rest projected)
