@@ -5,14 +5,12 @@ Generated pre-dawn by the `briefing` workflow (Phase 6+). Until a validated cand
 exists, this stays empty by design.
 
 
-## Briefing 2026-12-01
+## Briefing 2026-12-02
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
-### Event-risk calendar (next 14 days — 13 official FXMacroData times, rest projected)
+### Event-risk calendar (next 14 days — 12 official FXMacroData times, rest projected)
 | event | class | next (UTC) | source |
 |---|---|---|---|
-| job_openings | forex_macro | 2026-12-01 15:00 | official |
-| speech | forex_macro | 2026-12-01 15:00 | official |
 | CrudeInventories ⚠high | oil | 2026-12-02 14:30 ~ | projected |
 | initial_jobless_claims | forex_macro | 2026-12-03 13:30 | official |
 | average_hourly_earnings ⚠high | forex_macro | 2026-12-04 13:30 | official |
@@ -25,6 +23,7 @@ exists, this stays empty by design.
 | core_inflation ⚠high | forex_macro | 2026-12-10 13:30 | official |
 | inflation ⚠high | forex_macro | 2026-12-10 13:30 | official |
 | initial_jobless_claims | forex_macro | 2026-12-10 13:30 | official |
+| ppi | forex_macro | 2026-12-15 13:30 | official |
 
 _Per-signal briefing (once candidates are live): `news: <tag>; next event risk: <event ~date>` — see brief_for_signal(). No new intraday entry within 30 min of a ⚠high event; no holding a fresh position through one without a logged reason (D-021 §3)._
 
