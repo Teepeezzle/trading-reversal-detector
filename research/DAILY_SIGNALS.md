@@ -5,16 +5,12 @@ Generated pre-dawn by the `briefing` workflow (Phase 6+). Until a validated cand
 exists, this stays empty by design.
 
 
-## Briefing 2026-12-15
+## Briefing 2026-12-16
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
-### Event-risk calendar (next 14 days — 33 official FXMacroData times, rest projected)
+### Event-risk calendar (next 14 days — 31 official FXMacroData times, rest projected)
 | event | class | next (UTC) | source |
 |---|---|---|---|
-| treasury_auction | forex_macro | 2026-12-15 05:00 | official |
-| speech | forex_macro | 2026-12-15 12:00 | official |
-| ppi | forex_macro | 2026-12-15 13:30 | official |
-| speech | forex_macro | 2026-12-15 15:00 | official |
 | treasury_auction | forex_macro | 2026-12-16 05:00 | official |
 | retail_sales ⚠high | forex_macro | 2026-12-16 13:30 | official |
 | speech | forex_macro | 2026-12-16 14:00 | official |
@@ -28,16 +24,16 @@ exists, this stays empty by design.
 | current_account_balance | forex_macro | 2026-12-18 13:30 | official |
 | treasury_auction | forex_macro | 2026-12-21 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-21 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
 | treasury_auction ⚠high | forex_macro | 2026-12-22 05:00 | official |
+| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
+| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
-| core_pce ⚠high | forex_macro | 2026-12-23 13:30 | official |
 | durable_goods_orders | forex_macro | 2026-12-23 13:30 | official |
 | gdp ⚠high | forex_macro | 2026-12-23 13:30 | official |
 | pce ⚠high | forex_macro | 2026-12-23 13:30 | official |
+| core_pce ⚠high | forex_macro | 2026-12-23 13:30 | official |
 | treasury_auction | forex_macro | 2026-12-24 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-24 05:00 | official |
 | initial_jobless_claims | forex_macro | 2026-12-24 13:30 | official |
@@ -45,6 +41,8 @@ exists, this stays empty by design.
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
+| treasury_auction | forex_macro | 2026-12-29 05:00 | official |
+| treasury_auction | forex_macro | 2026-12-29 05:00 | official |
 
 _Per-signal briefing (once candidates are live): `news: <tag>; next event risk: <event ~date>` — see brief_for_signal(). No new intraday entry within 30 min of a ⚠high event; no holding a fresh position through one without a logged reason (D-021 §3)._
 
