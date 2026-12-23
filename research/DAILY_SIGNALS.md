@@ -5,15 +5,12 @@ Generated pre-dawn by the `briefing` workflow (Phase 6+). Until a validated cand
 exists, this stays empty by design.
 
 
-## Briefing 2026-12-22
+## Briefing 2026-12-23
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
-### Event-risk calendar (next 14 days — 26 official FXMacroData times, rest projected)
+### Event-risk calendar (next 14 days — 25 official FXMacroData times, rest projected)
 | event | class | next (UTC) | source |
 |---|---|---|---|
-| treasury_auction ⚠high | forex_macro | 2026-12-22 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-22 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-23 05:00 | official |
@@ -38,6 +35,8 @@ exists, this stays empty by design.
 | initial_jobless_claims | forex_macro | 2026-12-31 13:30 | official |
 | treasury_auction | forex_macro | 2027-01-04 05:00 | official |
 | treasury_auction | forex_macro | 2027-01-04 05:00 | official |
+| treasury_auction | forex_macro | 2027-01-05 05:00 | official |
+| job_openings | forex_macro | 2027-01-05 15:00 | official |
 
 _Per-signal briefing (once candidates are live): `news: <tag>; next event risk: <event ~date>` — see brief_for_signal(). No new intraday entry within 30 min of a ⚠high event; no holding a fresh position through one without a logged reason (D-021 §3)._
 
