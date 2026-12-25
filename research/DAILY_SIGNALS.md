@@ -8,12 +8,9 @@ exists, this stays empty by design.
 ## Briefing 2026-12-24
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
-### Event-risk calendar (next 14 days — 19 official FXMacroData times, rest projected)
+### Event-risk calendar (next 14 days — 16 official FXMacroData times, rest projected)
 | event | class | next (UTC) | source |
 |---|---|---|---|
-| treasury_auction | forex_macro | 2026-12-24 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-24 05:00 | official |
-| initial_jobless_claims | forex_macro | 2026-12-24 13:30 | official |
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
 | treasury_auction | forex_macro | 2026-12-28 05:00 | official |
