@@ -8,11 +8,9 @@ exists, this stays empty by design.
 ## Briefing 2026-12-31
 **No trades today.** No validated candidate exists yet (Phases 3–9 found 0 MTC-significant edges); an empty list is the honest output. The event-risk calendar below is live.
 
-### Event-risk calendar (next 14 days — 28 official FXMacroData times, rest projected)
+### Event-risk calendar (next 14 days — 26 official FXMacroData times, rest projected)
 | event | class | next (UTC) | source |
 |---|---|---|---|
-| treasury_auction | forex_macro | 2026-12-31 05:00 | official |
-| treasury_auction | forex_macro | 2026-12-31 05:00 | official |
 | treasury_auction | forex_macro | 2027-01-04 05:00 | official |
 | treasury_auction | forex_macro | 2027-01-04 05:00 | official |
 | speech | forex_macro | 2027-01-04 13:00 | official |
@@ -27,9 +25,9 @@ exists, this stays empty by design.
 | treasury_auction | forex_macro | 2027-01-07 05:00 | official |
 | trade_balance | forex_macro | 2027-01-07 13:30 | official |
 | speech | forex_macro | 2027-01-07 17:00 | official |
-| non_farm_payrolls ⚠high | forex_macro | 2027-01-08 13:30 | official |
 | unemployment ⚠high | forex_macro | 2027-01-08 13:30 | official |
 | average_hourly_earnings ⚠high | forex_macro | 2027-01-08 13:30 | official |
+| non_farm_payrolls ⚠high | forex_macro | 2027-01-08 13:30 | official |
 | consumer_confidence | forex_macro | 2027-01-08 16:00 | official |
 | treasury_auction | forex_macro | 2027-01-11 05:00 | official |
 | treasury_auction | forex_macro | 2027-01-11 05:00 | official |
